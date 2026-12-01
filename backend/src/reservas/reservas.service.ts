@@ -238,10 +238,14 @@ export class ReservasService implements OnModuleInit {
   async cancelar(id: string, body: any, cid: string, p?: Principal) {
     const resId = await this.findRow(id);
     await this.authorize(resId, p);
-    const solicitante = body?.solicitante ?? 'CLIENTE';
-    if (!['CLIENTE', 'SAGA_ORCHESTRATOR', 'ADMIN'].includes(solicitante))
+    // Booking (credencial de socio) puede identificarse con su propio texto en "solicitante" (BOOKING, PARTNER, USUARIO…):
+    // para él no se rechaza la cancelación por ese campo; se registra tal cual y se trata como cancelación de socio.
+    const esSocioKey = p?.type === 'api-key' || (p?.roles.includes('PARTNER') ?? false);
+    const pedido = typeof body?.solicitante === 'string' && body.solicitante.trim() ? body.solicitante.trim() : 'CLIENTE';
+    const solicitante = esSocioKey && !['CLIENTE', 'SAGA_ORCHESTRATOR', 'ADMIN'].includes(pedido) ? pedido.slice(0, 40).toUpperCase() : pedido;
+    if (!esSocioKey && !['CLIENTE', 'SAGA_ORCHESTRATOR', 'ADMIN'].includes(solicitante))
       throw badRequest('solicitante inválido.', 'VALIDATION_ERROR', [{ name: 'solicitante', reason: 'CLIENTE | SAGA_ORCHESTRATOR | ADMIN' }]);
-    const reason = body?.reason ? String(body.reason).slice(0, 255) : null;
+    const reason = body?.reason != null && body.reason !== '' ? String(body.reason).slice(0, 255) : null;
     // Un solicitante que dice ser ADMIN/SAGA debe tener el rol correspondiente.
     const privileged = p?.roles.some((r) => ['ADMIN', 'PARTNER', 'OPERADOR'].includes(r)) ?? false;
     if (solicitante !== 'CLIENTE' && !privileged) throw forbidden(`El solicitante ${solicitante} requiere rol ADMIN o credenciales de socio.`);

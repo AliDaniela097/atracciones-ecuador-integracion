@@ -22,11 +22,13 @@ import { AmqpService } from './bus/amqp.service.js';
 import { BusHandlers } from './bus/bus-handlers.service.js';
 import { AdminService } from './admin/admin.service.js';
 import { AdminController } from './admin/admin.controller.js';
+import { WebhooksService } from './webhooks/webhooks.service.js';
+import { WebhooksController } from './webhooks/webhooks.controller.js';
 
 // El orden de los controladores importa: CatalogDetailController (:id) va al final para no capturar
 // /atracciones/health, /atracciones/reservas, /atracciones/eventos ni /atracciones/promociones.
 @Module({
-  controllers: [AuthController, CatalogController, ReservasController, ClientesController, PromocionesController, EventosController, HealthController, AdminController, CatalogDetailController],
-  providers: [Db, ContractService, AuthGuard, AuthService, CatalogService, OutboxService, ReservasService, PromocionesService, GrpcInventoryService, AdminService, MicroserviciosService, BookingCheckinService, ClientesService, AmqpService, BusHandlers],
+  controllers: [AuthController, CatalogController, ReservasController, ClientesController, PromocionesController, EventosController, HealthController, AdminController, WebhooksController, CatalogDetailController],
+  providers: [Db, ContractService, AuthGuard, AuthService, CatalogService, OutboxService, ReservasService, PromocionesService, GrpcInventoryService, AdminService, WebhooksService, MicroserviciosService, BookingCheckinService, ClientesService, AmqpService, BusHandlers],
 })
 export class AppModule {}

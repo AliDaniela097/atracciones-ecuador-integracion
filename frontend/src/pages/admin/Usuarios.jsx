@@ -81,19 +81,45 @@ export default function Usuarios() {
   const enlace = `${window.location.origin}/#/login?admin=1`;
   const cambiar = async (u, body) => { setErr(null); try { await api('PATCH', `/admin/usuarios/${u.id}`, { body }); cargar(q); } catch (x) { setErr(x); } };
 
-  /** Clientes (solo lectura): todos los turistas que han reservado por la web o por Booking, con el resumen de sus reservas. */
+  /** Usuarios: cuentas registradas (clientes de la web) + clientes que reservaron (web o Booking). CRUD completo. */
+  const [orig, setOrig] = useState(''); const [form, setForm] = useState(null); const [msgU, setMsgU] = useState(null); const [guardando, setGuardando] = useState(false); const [okU, setOkU] = useState(null);
   const cargarClientes = async () => {
-    try { const r = await api('GET', '/admin/clientes', { query: { q: qc, page: pc, limit: POR_PAGINA } }); setCl(r); setErrCl(null); }
+    try { const r = await api('GET', '/admin/personas', { query: { q: qc, origen: orig, page: pc, limit: POR_PAGINA } }); setCl(r); setErrCl(null); }
     catch (x) { if (x.status === 429) throw x; setErrCl(x); }
   };
-  useEffect(() => { const t = setTimeout(cargarClientes, 0); return () => clearTimeout(t); }, [qc, pc]); // eslint-disable-line
+  useEffect(() => { const t = setTimeout(cargarClientes, 0); return () => clearTimeout(t); }, [qc, pc, orig]); // eslint-disable-line
   useSondeo(cargarClientes, { cada: CADA_CLIENTES_MS, activo: tab === 'usuarios' });
+  const nuevoUsuario = () => { setOkU(null); setMsgU(null); setForm({ modo: 'crear', nombre: '', apellido: '', email: '', password: crearClave(), ver: true }); };
+  const editarUsuario = (c) => { setOkU(null); setMsgU(null); setForm(c.origen === 'CUENTA'
+    ? { modo: 'editar', origen: 'CUENTA', id: c.id, nombre: c.nombres, apellido: c.apellidos, email: c.email, password: '', activo: c.activo, ver: false }
+    : { modo: 'editar', origen: 'CLIENTE', id: c.id, nombre: c.nombre, email: c.email, telefono: c.telefono, tipo_documento: c.tipo_documento, documento: c.documento }); };
+  const guardarUsuario = async (e) => {
+    e.preventDefault(); setMsgU(null); setOkU(null); setGuardando(true);
+    try {
+      if (form.modo === 'crear') {
+        await api('POST', '/admin/personas', { body: { nombre: form.nombre, apellido: form.apellido, email: form.email, password: form.password } });
+        setOkU({ texto: `Usuario creado: ${form.email}`, clave: form.password });
+      } else if (form.origen === 'CUENTA') {
+        const b = { nombre: form.nombre, apellido: form.apellido, email: form.email, activo: form.activo }; if (form.password) b.password = form.password;
+        await api('PATCH', `/admin/personas/CUENTA/${form.id}`, { body: b }); setOkU({ texto: 'Cambios guardados.' });
+      } else {
+        await api('PATCH', `/admin/personas/CLIENTE/${form.id}`, { body: { nombre: form.nombre, email: form.email, telefono: form.telefono, tipo_documento: form.tipo_documento, documento: form.documento } }); setOkU({ texto: 'Cambios guardados.' });
+      }
+      setForm(null); cargarClientes();
+    } catch (x) { setMsgU(x); } finally { setGuardando(false); }
+  };
+  const alternarUsuario = async (c) => { setMsgU(null); setOkU(null); try { await api('PATCH', `/admin/personas/CUENTA/${c.id}`, { body: { activo: !c.activo } }); cargarClientes(); } catch (x) { setMsgU(x); } };
+  const eliminarUsuario = async (c) => {
+    if (!window.confirm(`¿Eliminar a ${c.nombre} (${c.email})? Esta acción no se puede deshacer.`)) return;
+    setMsgU(null); setOkU(null);
+    try { await api('DELETE', `/admin/personas/${c.origen}/${c.id}`); setOkU({ texto: `Se eliminó a ${c.nombre}.` }); cargarClientes(); } catch (x) { setMsgU(x); }
+  };
   const cambiarTab = (t) => { setTab(t); setPag(1); };
 
   return (
     <section>
       <h1>Empleados y usuarios</h1>
-      <p className="meta">Los <strong>empleados</strong> trabajan en el panel de administración. Los <strong>usuarios</strong> son los clientes que han reservado (por la web o por Booking); es una lista de solo lectura.</p>
+      <p className="meta">Los <strong>empleados</strong> trabajan en el panel de administración. Los <strong>usuarios</strong> son todos los registrados: las cuentas de la web y los clientes que reservaron (por la web o por Booking). Aquí puedes crearlos, editarlos y eliminarlos.</p>
 
       <div className="pestanas" role="tablist">
         <button role="tab" aria-selected={tab === 'empleados'} className={tab === 'empleados' ? 'activa' : ''} onClick={() => cambiarTab('empleados')}>Empleados{todos ? ` (${empleados.length})` : ''}</button>
@@ -148,20 +174,57 @@ export default function Usuarios() {
         )}
         <Paginacion meta={meta} onPagina={(p) => setPag(p)} />
       </>) : (<>
-        <h2>Usuarios (clientes que reservaron)</h2>
-        <p className="meta">Solo lectura. Se actualiza solo cada {CADA_CLIENTES_MS / 1000} segundos: los clientes que hacen check-in o reservan desde Booking aparecen aquí.</p>
-        <div className="filtros" role="search"><input type="search" placeholder="Buscar por nombre, cédula, correo o teléfono…" value={qc} onChange={(e) => { setQc(e.target.value); setPc(1); }} aria-label="Buscar clientes" /></div>
+        <div className="barra-titulo"><h2>Usuarios</h2>{!form && <button type="button" onClick={nuevoUsuario}>Nuevo usuario</button>}</div>
+        <p className="meta">Se actualiza solo cada {CADA_CLIENTES_MS / 1000} segundos. «Cuenta» es quien se registró en la web; «Cliente» es quien reservó (también desde Booking) y no tiene cuenta.</p>
+        {okU && <div className="alerta ok" role="status">{okU.texto}{okU.clave && <> · Contraseña: <strong className="clave">{okU.clave}</strong><br /><span className="meta">Se muestra una sola vez; entrégala de forma privada.</span></>}</div>}
+        <Error_ e={msgU} />
+        {form && (
+          <form className="formulario" onSubmit={guardarUsuario}>
+            <h2>{form.modo === 'crear' ? 'Nuevo usuario' : form.origen === 'CUENTA' ? 'Editar cuenta' : 'Editar cliente'}</h2>
+            <div className="fila">
+              <label className="campo"><span>{form.origen === 'CLIENTE' ? 'Nombre completo' : 'Nombre'}</span><input required value={form.nombre} onChange={(e) => setForm({ ...form, nombre: e.target.value })} autoComplete="off" /></label>
+              {form.origen !== 'CLIENTE' && <label className="campo"><span>Apellido</span><input required value={form.apellido} onChange={(e) => setForm({ ...form, apellido: e.target.value })} autoComplete="off" /></label>}
+            </div>
+            <label className="campo"><span>Correo</span><input type="email" required value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} autoComplete="off" /></label>
+            {form.origen === 'CLIENTE' && (<>
+              <div className="fila">
+                <label className="campo"><span>Tipo de documento</span><select value={form.tipo_documento} onChange={(e) => setForm({ ...form, tipo_documento: e.target.value })}><option value="CEDULA">Cédula</option><option value="PASAPORTE">Pasaporte</option><option value="RUC">RUC</option></select></label>
+                <label className="campo"><span>Documento</span><input required value={form.documento} onChange={(e) => setForm({ ...form, documento: e.target.value })} autoComplete="off" /></label>
+              </div>
+              <label className="campo"><span>Teléfono</span><input required value={form.telefono} onChange={(e) => setForm({ ...form, telefono: e.target.value })} autoComplete="off" placeholder="0991234567" /></label>
+            </>)}
+            {form.origen !== 'CLIENTE' && (
+              <label className="campo"><span>{form.modo === 'crear' ? 'Contraseña' : 'Nueva contraseña (déjala vacía para no cambiarla)'}</span>
+                <span className="fila"><input type={form.ver ? 'text' : 'password'} required={form.modo === 'crear'} value={form.password} onChange={(e) => setForm({ ...form, password: e.target.value })} autoComplete="new-password" placeholder="Mínimo 8, con letras y números" />
+                  <button type="button" className="sec" onClick={() => setForm({ ...form, password: crearClave(), ver: true })}>Generar</button>
+                  <button type="button" className="sec" onClick={() => setForm({ ...form, ver: !form.ver })}>{form.ver ? 'Ocultar' : 'Ver'}</button></span></label>
+            )}
+            {form.modo === 'editar' && form.origen === 'CUENTA' && <label className="chk"><input type="checkbox" checked={form.activo} onChange={(e) => setForm({ ...form, activo: e.target.checked })} /> Cuenta activa (si la desmarcas, no podrá ingresar)</label>}
+            <div className="fila"><button disabled={guardando}>{guardando ? 'Guardando…' : form.modo === 'crear' ? 'Crear usuario' : 'Guardar cambios'}</button><button type="button" className="sec" onClick={() => setForm(null)}>Cancelar</button></div>
+          </form>
+        )}
+        <div className="filtros" role="search">
+          <input type="search" placeholder="Buscar por nombre, cédula, correo o teléfono…" value={qc} onChange={(e) => { setQc(e.target.value); setPc(1); }} aria-label="Buscar usuarios" />
+          <select value={orig} onChange={(e) => { setOrig(e.target.value); setPc(1); }} aria-label="Tipo de usuario"><option value="">Todos</option><option value="CUENTA">Solo cuentas registradas</option><option value="CLIENTE">Solo clientes de reservas</option></select>
+        </div>
         <Error_ e={errCl} />
-        {!cl ? <Cargando /> : !cl.data.length ? <p className="vacio">{qc ? 'No hay clientes con esa búsqueda.' : 'Todavía no hay clientes con reservas.'}</p> : (
+        {!cl ? <Cargando /> : !cl.data.length ? <p className="vacio">{qc || orig ? 'No hay usuarios con esa búsqueda.' : 'Todavía no hay usuarios.'}</p> : (
           <div className="scroll"><table className="tabla-clientes">
-            <thead><tr><th>Cliente</th><th>Documento</th><th>Correo</th><th>Teléfono</th><th>Reservas</th><th>Vigentes</th><th>Check-in</th><th>Canceladas</th><th>Última</th></tr></thead>
+            <thead><tr><th>Usuario</th><th>Tipo</th><th>Documento</th><th>Correo</th><th>Teléfono</th><th>Reservas</th><th>Estado</th><th>Registrado</th><th></th></tr></thead>
             <tbody>{cl.data.map((c) => (
-              <tr key={c.id}>
+              <tr key={`${c.origen}-${c.id}`}>
                 <td className="nom">{c.nombre}</td>
-                <td className="nw"><strong>{c.documento}</strong> <small>{c.tipo_documento === 'CEDULA' ? 'Cédula' : c.tipo_documento === 'PASAPORTE' ? 'Pasaporte' : 'RUC'}</small></td>
-                <td>{c.email}</td><td>{c.telefono}</td>
-                <td>{c.reservas}</td><td>{c.vigentes}</td><td>{c.checkins}</td><td>{c.canceladas}</td>
-                <td>{fecha(c.ultima_reserva)}</td>
+                <td><span className={`ins ${c.origen === 'CUENTA' ? 'ins-confirmed' : 'ins-ultimos_cupos'}`}>{c.origen === 'CUENTA' ? 'Cuenta' : 'Cliente'}</span></td>
+                <td className="nw">{c.documento ? <><strong>{c.documento}</strong> <small>{c.tipo_documento === 'CEDULA' ? 'Cédula' : c.tipo_documento === 'PASAPORTE' ? 'Pasaporte' : 'RUC'}</small></> : '—'}</td>
+                <td>{c.email}</td><td>{c.telefono ?? '—'}</td>
+                <td>{c.reservas ?? '—'}</td>
+                <td><span className={`ins ${c.activo ? 'ins-publicada' : 'ins-inactiva'}`}>{c.origen === 'CLIENTE' ? 'Con reservas' : c.activo ? 'Activa' : 'Desactivada'}</span></td>
+                <td>{fecha(c.creado_en)}</td>
+                <td className="acc">
+                  <button type="button" className="sec" onClick={() => editarUsuario(c)}>Editar</button>{' '}
+                  {c.origen === 'CUENTA' && <><button type="button" className="sec" onClick={() => alternarUsuario(c)}>{c.activo ? 'Desactivar' : 'Activar'}</button>{' '}</>}
+                  <button type="button" className="sec peligro" onClick={() => eliminarUsuario(c)}>Eliminar</button>
+                </td>
               </tr>))}</tbody></table></div>
         )}
         <Paginacion meta={cl?.metadata} onPagina={(p) => setPc(p)} />

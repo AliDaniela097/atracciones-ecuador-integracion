@@ -61,6 +61,10 @@ export class AdminController {
   @Get('reservas') reservas(@Query() q: any) { return this.r.listar(q); }
   @Get('usuarios') usuarios(@Query() q: any) { return this.a.listUsuarios(q); }
   @Get('clientes') clientes(@Query() q: any) { return this.a.listClientes(q); }
+  @Get('personas') personas(@Query() q: any) { return this.a.listPersonas(q); }
+  @Post('personas') crearPersona(@Body() b: any) { return this.a.crearPersona(b); }
+  @Patch('personas/:origen/:id') editarPersona(@Param('origen') o: string, @Param('id', ParseIntPipe) id: number, @Body() b: any) { return this.a.editarPersona(o.toUpperCase(), id, b); }
+  @Delete('personas/:origen/:id') eliminarPersona(@Param('origen') o: string, @Param('id', ParseIntPipe) id: number, @Req() req: R) { return this.a.eliminarPersona(o.toUpperCase(), id, req.principal?.id); }
   @Patch('usuarios/:id') patchUsuario(@Param('id', ParseIntPipe) id: number, @Body() b: any, @Req() req: R) { return this.a.patchUsuario(id, b, req.principal?.id); }
 
   // Sincronización gRPC con Booking

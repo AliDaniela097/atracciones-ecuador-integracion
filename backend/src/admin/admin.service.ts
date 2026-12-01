@@ -1,10 +1,11 @@
 import { Inject, Injectable } from '@nestjs/common';
 import { randomBytes } from 'node:crypto';
+import bcrypt from 'bcryptjs';
 import type { PoolClient } from 'pg';
 import { Db } from '../db/db.service.js';
 import { OutboxService } from '../eventos/outbox.service.js';
 import { badRequest, conflict, notFound, type InvalidParam } from '../common/problem.js';
-import { escapeLike, isRealDate, pageMeta, pageQuery, parseTime, todayEC } from '../common/util.js';
+import { cedulaValida, correoValido, escapeLike, isRealDate, pageMeta, pageQuery, parseTime, telefonoValido, todayEC } from '../common/util.js';
 
 const ALNUM = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789';
 const code12 = () => Array.from(randomBytes(12), (b) => ALNUM[b % ALNUM.length]).join('');
@@ -339,6 +340,97 @@ export class AdminService {
          FROM cliente c LEFT JOIN reserva r ON r.cli_id=c.cli_id LEFT JOIN estado_reserva e ON e.est_id=r.est_id
         WHERE ${w} GROUP BY c.cli_id ORDER BY MAX(r.res_creado_en) DESC NULLS LAST, c.cli_id DESC LIMIT $${params.length - 1} OFFSET $${params.length}`, params);
     return { metadata: pageMeta(rows[0]?.total ?? 0, p), data: rows.map(({ total, ...r }) => r) };
+  }
+
+  // ---------- CRUD de usuarios (cuentas registradas + clientes de reservas) ----------
+  private static readonly SOLO_CLIENTE = `EXISTS (SELECT 1 FROM usuario_rol ur JOIN rol r ON r.rol_id=ur.rol_id WHERE ur.usu_id=u.usu_id AND r.rol_nombre='CLIENTE')
+     AND NOT EXISTS (SELECT 1 FROM usuario_rol ur JOIN rol r ON r.rol_id=ur.rol_id WHERE ur.usu_id=u.usu_id AND r.rol_nombre IN ('ADMIN','OPERADOR'))`;
+  private claveValida(pw: string) { return pw.length >= 8 && /[A-Za-z]/.test(pw) && /\d/.test(pw); }
+  private async cuentaCliente(id: number) {
+    const u = await this.db.one(`SELECT u.usu_id FROM usuario u WHERE u.usu_id=$1`, [id]);
+    if (!u) throw notFound('La cuenta no existe.', 'USER_NOT_FOUND');
+    const ok = await this.db.one(`SELECT 1 FROM usuario u WHERE u.usu_id=$1 AND ${AdminService.SOLO_CLIENTE}`, [id]);
+    if (!ok) throw conflict('Esa cuenta es de un empleado: se gestiona en la pestaña Empleados.', 'NOT_A_CLIENT_ACCOUNT');
+  }
+  /** Lista unificada: cuentas registradas (rol CLIENTE) y clientes que reservaron (por la web o por Booking). */
+  async listPersonas(q: Record<string, any>) {
+    const p = pageQuery(q, 15, 100); const params: unknown[] = []; const w: string[] = ['TRUE'];
+    if (q.origen === 'CUENTA' || q.origen === 'CLIENTE') { params.push(q.origen); w.push(`origen=$${params.length}`); }
+    if (q.q) { params.push(like(q.q)); const n = params.length; w.push(`(nombre ILIKE $${n} OR email ILIKE $${n} OR COALESCE(documento,'') ILIKE $${n} OR COALESCE(telefono,'') ILIKE $${n})`); }
+    params.push(p.limit, p.offset);
+    const rows = await this.db.query(
+      `SELECT *, COUNT(*) OVER() AS total FROM (
+         SELECT 'CUENTA'::text AS origen, u.usu_id AS id, u.usu_nombre || ' ' || u.usu_apellido AS nombre, u.usu_nombre AS nombres, u.usu_apellido AS apellidos, u.usu_correo::text AS email,
+                NULL::text AS telefono, NULL::text AS tipo_documento, NULL::text AS documento, u.usu_activo AS activo, NULL::int AS reservas, u.usu_creado_en AS creado_en, u.usu_ultimo_acceso AS ultimo_acceso
+           FROM usuario u WHERE ${AdminService.SOLO_CLIENTE}
+         UNION ALL
+         SELECT 'CLIENTE', c.cli_id, c.cli_nombre, c.cli_nombre, NULL, c.cli_correo::text, c.cli_telefono, c.cli_tipo_documento, c.cli_documento, TRUE,
+                (SELECT COUNT(*)::int FROM reserva r WHERE r.cli_id=c.cli_id), c.cli_creado_en, NULL
+           FROM cliente c) x
+        WHERE ${w.join(' AND ')} ORDER BY creado_en DESC, id DESC LIMIT $${params.length - 1} OFFSET $${params.length}`, params);
+    return { metadata: pageMeta(rows[0]?.total ?? 0, p), data: rows.map(({ total, ...r }) => r) };
+  }
+  async crearPersona(b: any) {
+    const email = String(b?.email ?? '').trim().toLowerCase(); const password = String(b?.password ?? '');
+    const nombre = String(b?.nombre ?? '').trim(); const apellido = String(b?.apellido ?? '').trim(); const inv: InvalidParam[] = [];
+    if (!correoValido(email)) inv.push({ name: 'email', reason: 'Correo inválido' });
+    if (!this.claveValida(password)) inv.push({ name: 'password', reason: 'Mínimo 8 caracteres con letras y números' });
+    if (!nombre) inv.push({ name: 'nombre', reason: 'Obligatorio' });
+    if (!apellido) inv.push({ name: 'apellido', reason: 'Obligatorio' });
+    if (inv.length) throw badRequest('Datos del usuario inválidos.', 'VALIDATION_ERROR', inv);
+    if (await this.db.one('SELECT 1 FROM usuario WHERE usu_correo=$1', [email])) throw conflict('Ya existe una cuenta con ese correo.', 'EMAIL_ALREADY_REGISTERED');
+    const hash = await bcrypt.hash(password, 10);
+    return this.db.tx(async (c) => {
+      const row = (await c.query('INSERT INTO usuario (usu_correo, usu_password, usu_nombre, usu_apellido) VALUES ($1,$2,$3,$4) RETURNING usu_id', [email, hash, nombre, apellido])).rows[0];
+      await c.query(`INSERT INTO usuario_rol SELECT $1, rol_id FROM rol WHERE rol_nombre='CLIENTE'`, [row.usu_id]);
+      return { id: Number(row.usu_id), origen: 'CUENTA' };
+    });
+  }
+  async editarPersona(origen: string, id: number, b: any) {
+    const inv: InvalidParam[] = [];
+    if (origen === 'CUENTA') {
+      await this.cuentaCliente(id);
+      const sets: string[] = []; const v: unknown[] = [id];
+      const add = (col: string, val: unknown) => { v.push(val); sets.push(`${col}=$${v.length}`); };
+      if (b.nombre !== undefined) { const t = String(b.nombre).trim(); if (!t) inv.push({ name: 'nombre', reason: 'Obligatorio' }); else add('usu_nombre', t); }
+      if (b.apellido !== undefined) { const t = String(b.apellido).trim(); if (!t) inv.push({ name: 'apellido', reason: 'Obligatorio' }); else add('usu_apellido', t); }
+      if (b.email !== undefined) { const t = String(b.email).trim().toLowerCase(); if (!correoValido(t)) inv.push({ name: 'email', reason: 'Correo inválido' }); else add('usu_correo', t); }
+      if (b.password) { const t = String(b.password); if (!this.claveValida(t)) inv.push({ name: 'password', reason: 'Mínimo 8 caracteres con letras y números' }); else add('usu_password', await bcrypt.hash(t, 10)); }
+      if (b.activo !== undefined) add('usu_activo', !!b.activo);
+      if (inv.length) throw badRequest('Datos del usuario inválidos.', 'VALIDATION_ERROR', inv);
+      if (!sets.length) return { ok: true };
+      try { await this.db.query(`UPDATE usuario SET ${sets.join(', ')} WHERE usu_id=$1`, v); }
+      catch (e: any) { if (e?.code === '23505') throw conflict('Ya existe una cuenta con ese correo.', 'EMAIL_ALREADY_REGISTERED'); throw e; }
+      return { ok: true };
+    }
+    if (origen !== 'CLIENTE') throw badRequest('Origen inválido.', 'VALIDATION_ERROR');
+    const c = await this.db.one('SELECT * FROM cliente WHERE cli_id=$1', [id]);
+    if (!c) throw notFound('El cliente no existe.', 'CUSTOMER_NOT_FOUND');
+    const nombre = b.nombre !== undefined ? String(b.nombre).trim() : c.cli_nombre; const email = b.email !== undefined ? String(b.email).trim().toLowerCase() : c.cli_correo;
+    const telefono = b.telefono !== undefined ? String(b.telefono).trim() : c.cli_telefono; const tipo = b.tipo_documento !== undefined ? String(b.tipo_documento) : c.cli_tipo_documento;
+    const doc = b.documento !== undefined ? String(b.documento).trim() : c.cli_documento;
+    if (!nombre) inv.push({ name: 'nombre', reason: 'Obligatorio' });
+    if (!correoValido(email)) inv.push({ name: 'email', reason: 'Correo inválido' });
+    if (!telefonoValido(telefono)) inv.push({ name: 'telefono', reason: 'Teléfono inválido' });
+    if (!['CEDULA', 'PASAPORTE', 'RUC'].includes(tipo)) inv.push({ name: 'tipo_documento', reason: 'Debe ser CEDULA, PASAPORTE o RUC' });
+    if (!doc) inv.push({ name: 'documento', reason: 'Obligatorio' });
+    else if (tipo === 'CEDULA' && (tipo !== c.cli_tipo_documento || doc !== c.cli_documento) && !cedulaValida(doc)) inv.push({ name: 'documento', reason: 'La cédula no supera la validación del Registro Civil' });
+    if (inv.length) throw badRequest('Datos del cliente inválidos.', 'VALIDATION_ERROR', inv);
+    try { await this.db.query('UPDATE cliente SET cli_nombre=$2, cli_correo=$3, cli_telefono=$4, cli_tipo_documento=$5, cli_documento=$6 WHERE cli_id=$1', [id, nombre, email, telefono, tipo, doc]); }
+    catch (e: any) { if (e?.code === '23505') throw conflict('Ya existe otro cliente con ese documento.', 'DOCUMENT_ALREADY_REGISTERED'); throw e; }
+    return { ok: true };
+  }
+  async eliminarPersona(origen: string, id: number, selfId?: number) {
+    if (origen === 'CUENTA') {
+      if (id === selfId) throw conflict('No puede eliminar su propia cuenta.', 'SELF_LOCKOUT');
+      await this.cuentaCliente(id);
+      await this.db.query('DELETE FROM usuario WHERE usu_id=$1', [id]); return { ok: true };
+    }
+    if (origen !== 'CLIENTE') throw badRequest('Origen inválido.', 'VALIDATION_ERROR');
+    const c = await this.db.one('SELECT (SELECT COUNT(*)::int FROM reserva r WHERE r.cli_id=c.cli_id) AS n FROM cliente c WHERE c.cli_id=$1', [id]);
+    if (!c) throw notFound('El cliente no existe.', 'CUSTOMER_NOT_FOUND');
+    if (c.n > 0) throw conflict(`Este cliente tiene ${c.n} reserva(s) registradas y no se puede eliminar; su historial se conserva. Puedes editar sus datos.`, 'CUSTOMER_HAS_RESERVATIONS');
+    await this.db.query('DELETE FROM cliente WHERE cli_id=$1', [id]); return { ok: true };
   }
   async patchUsuario(id: number, body: any, selfId?: number) {
     if (id === selfId && (body.activo === false || (Array.isArray(body.roles) && !body.roles.includes('ADMIN'))))

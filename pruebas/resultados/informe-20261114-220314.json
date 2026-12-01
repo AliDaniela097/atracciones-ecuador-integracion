@@ -1,0 +1,2605 @@
+{
+  "generado_ecuador": "2026-11-14 22:03:14",
+  "api": "https://alisson-atracciones-api.azurewebsites.net/api/v3",
+  "web": "https://alisson-atracciones-api.azurewebsites.net",
+  "rondas": 2,
+  "escritura": true,
+  "resumen": {
+    "UNITARIA": {
+      "total": 62,
+      "ejecutados": 62,
+      "omitidos": 0,
+      "aprobados": 62,
+      "kappa": {
+        "n": 62,
+        "po": 1,
+        "pe": 0.5130072840790844,
+        "k": 1,
+        "m": {
+          "ACEPTA": {
+            "ACEPTA": 26,
+            "RECHAZA": 0,
+            "ERROR": 0
+          },
+          "RECHAZA": {
+            "ACEPTA": 0,
+            "RECHAZA": 36,
+            "ERROR": 0
+          },
+          "ERROR": {
+            "ACEPTA": 0,
+            "RECHAZA": 0,
+            "ERROR": 0
+          }
+        },
+        "ee": 0,
+        "ic": [
+          1,
+          1
+        ],
+        "interp": "casi perfecto",
+        "nota": ""
+      },
+      "repetibilidad": {
+        "n": 62,
+        "po": 1,
+        "pe": 0.5130072840790844,
+        "k": 1,
+        "m": {
+          "ACEPTA": {
+            "ACEPTA": 26,
+            "RECHAZA": 0,
+            "ERROR": 0
+          },
+          "RECHAZA": {
+            "ACEPTA": 0,
+            "RECHAZA": 36,
+            "ERROR": 0
+          },
+          "ERROR": {
+            "ACEPTA": 0,
+            "RECHAZA": 0,
+            "ERROR": 0
+          }
+        },
+        "ee": 0,
+        "ic": [
+          1,
+          1
+        ],
+        "interp": "casi perfecto",
+        "nota": ""
+      }
+    },
+    "INTEGRACION": {
+      "total": 28,
+      "ejecutados": 27,
+      "omitidos": 1,
+      "aprobados": 27,
+      "kappa": {
+        "n": 27,
+        "po": 1,
+        "pe": 0.5061728395061729,
+        "k": 1,
+        "m": {
+          "ACEPTA": {
+            "ACEPTA": 12,
+            "RECHAZA": 0,
+            "ERROR": 0
+          },
+          "RECHAZA": {
+            "ACEPTA": 0,
+            "RECHAZA": 15,
+            "ERROR": 0
+          },
+          "ERROR": {
+            "ACEPTA": 0,
+            "RECHAZA": 0,
+            "ERROR": 0
+          }
+        },
+        "ee": 0,
+        "ic": [
+          1,
+          1
+        ],
+        "interp": "casi perfecto",
+        "nota": ""
+      },
+      "repetibilidad": {
+        "n": 27,
+        "po": 1,
+        "pe": 0.5061728395061729,
+        "k": 1,
+        "m": {
+          "ACEPTA": {
+            "ACEPTA": 12,
+            "RECHAZA": 0,
+            "ERROR": 0
+          },
+          "RECHAZA": {
+            "ACEPTA": 0,
+            "RECHAZA": 15,
+            "ERROR": 0
+          },
+          "ERROR": {
+            "ACEPTA": 0,
+            "RECHAZA": 0,
+            "ERROR": 0
+          }
+        },
+        "ee": 0,
+        "ic": [
+          1,
+          1
+        ],
+        "interp": "casi perfecto",
+        "nota": ""
+      }
+    },
+    "E2E": {
+      "total": 19,
+      "ejecutados": 8,
+      "omitidos": 11,
+      "aprobados": 8,
+      "kappa": {
+        "n": 8,
+        "po": 1,
+        "pe": 0.53125,
+        "k": 1,
+        "m": {
+          "ACEPTA": {
+            "ACEPTA": 5,
+            "RECHAZA": 0,
+            "ERROR": 0
+          },
+          "RECHAZA": {
+            "ACEPTA": 0,
+            "RECHAZA": 3,
+            "ERROR": 0
+          },
+          "ERROR": {
+            "ACEPTA": 0,
+            "RECHAZA": 0,
+            "ERROR": 0
+          }
+        },
+        "ee": 0,
+        "ic": [
+          1,
+          1
+        ],
+        "interp": "casi perfecto",
+        "nota": ""
+      },
+      "repetibilidad": {
+        "n": 8,
+        "po": 1,
+        "pe": 0.53125,
+        "k": 1,
+        "m": {
+          "ACEPTA": {
+            "ACEPTA": 5,
+            "RECHAZA": 0,
+            "ERROR": 0
+          },
+          "RECHAZA": {
+            "ACEPTA": 0,
+            "RECHAZA": 3,
+            "ERROR": 0
+          },
+          "ERROR": {
+            "ACEPTA": 0,
+            "RECHAZA": 0,
+            "ERROR": 0
+          }
+        },
+        "ee": 0,
+        "ic": [
+          1,
+          1
+        ],
+        "interp": "casi perfecto",
+        "nota": ""
+      }
+    },
+    "GLOBAL": {
+      "total": 109,
+      "ejecutados": 97,
+      "omitidos": 12,
+      "aprobados": 97,
+      "kappa": {
+        "n": 97,
+        "po": 1,
+        "pe": 0.5064300138165586,
+        "k": 1,
+        "m": {
+          "ACEPTA": {
+            "ACEPTA": 43,
+            "RECHAZA": 0,
+            "ERROR": 0
+          },
+          "RECHAZA": {
+            "ACEPTA": 0,
+            "RECHAZA": 54,
+            "ERROR": 0
+          },
+          "ERROR": {
+            "ACEPTA": 0,
+            "RECHAZA": 0,
+            "ERROR": 0
+          }
+        },
+        "ee": 0,
+        "ic": [
+          1,
+          1
+        ],
+        "interp": "casi perfecto",
+        "nota": ""
+      },
+      "repetibilidad": {
+        "n": 97,
+        "po": 1,
+        "pe": 0.5064300138165586,
+        "k": 1,
+        "m": {
+          "ACEPTA": {
+            "ACEPTA": 43,
+            "RECHAZA": 0,
+            "ERROR": 0
+          },
+          "RECHAZA": {
+            "ACEPTA": 0,
+            "RECHAZA": 54,
+            "ERROR": 0
+          },
+          "ERROR": {
+            "ACEPTA": 0,
+            "RECHAZA": 0,
+            "ERROR": 0
+          }
+        },
+        "ee": 0,
+        "ic": [
+          1,
+          1
+        ],
+        "interp": "casi perfecto",
+        "nota": ""
+      }
+    }
+  },
+  "casos": [
+    [
+      {
+        "id": "U-CED-OK1",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"1700000019\") → cédula válida (Pichincha)",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "cedulaValida(\"1700000019\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-OK2",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"0100000025\") → cédula válida (Azuay)",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "cedulaValida(\"0100000025\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-OK3",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"2400000036\") → cédula válida (Santa Elena)",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "cedulaValida(\"2400000036\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-OK4",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"3000000046\") → cédula válida (ecuatoriano en el exterior)",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "cedulaValida(\"3000000046\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-OK5",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"1712345675\") → cédula válida",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "cedulaValida(\"1712345675\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-NO1",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"1700000010\") → dígito verificador incorrecto",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "cedulaValida(\"1700000010\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-NO2",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"2500000016\") → provincia 25 inexistente",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "cedulaValida(\"2500000016\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-NO3",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"1760000016\") → tercer dígito 6",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "cedulaValida(\"1760000016\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-NO4",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"0000000000\") → solo ceros",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "cedulaValida(\"0000000000\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-NO5",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"123\") → muy corta",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "cedulaValida(\"123\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-NO6",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"abcdefghij\") → letras",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "cedulaValida(\"abcdefghij\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-NO7",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"17000000161\") → once dígitos",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "cedulaValida(\"17000000161\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-NO8",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"\") → vacía",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "cedulaValida(\"\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-TEL-OK1",
+        "nivel": "UNITARIA",
+        "nombre": "telefonoValido(\"0991234567\") → celular",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "telefonoValido(\"0991234567\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-TEL-OK2",
+        "nivel": "UNITARIA",
+        "nombre": "telefonoValido(\"+593991234567\") → internacional",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "telefonoValido(\"+593991234567\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-TEL-OK3",
+        "nivel": "UNITARIA",
+        "nombre": "telefonoValido(\"099 123 4567\") → con espacios",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "telefonoValido(\"099 123 4567\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-TEL-OK4",
+        "nivel": "UNITARIA",
+        "nombre": "telefonoValido(\"099-123-4567\") → con guiones",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "telefonoValido(\"099-123-4567\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-TEL-NO1",
+        "nivel": "UNITARIA",
+        "nombre": "telefonoValido(\"123\") → muy corto",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "telefonoValido(\"123\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-TEL-NO2",
+        "nivel": "UNITARIA",
+        "nombre": "telefonoValido(\"0891234567\") → no empieza con 09",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "telefonoValido(\"0891234567\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-TEL-NO3",
+        "nivel": "UNITARIA",
+        "nombre": "telefonoValido(\"09912345\") → incompleto",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "telefonoValido(\"09912345\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-TEL-NO4",
+        "nivel": "UNITARIA",
+        "nombre": "telefonoValido(\"\") → vacío",
+        "esperado": "RECHAZA",
+        "ms": 1,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "telefonoValido(\"\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-TEL-NO5",
+        "nivel": "UNITARIA",
+        "nombre": "telefonoValido(\"abcdefghij\") → letras",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "telefonoValido(\"abcdefghij\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-TEL-NO6",
+        "nivel": "UNITARIA",
+        "nombre": "telefonoValido(\"+12\") → internacional muy corto",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "telefonoValido(\"+12\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-MAIL-OK1",
+        "nivel": "UNITARIA",
+        "nombre": "correoValido(\"ali@gmail.com\") → simple",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "correoValido(\"ali@gmail.com\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-MAIL-OK2",
+        "nivel": "UNITARIA",
+        "nombre": "correoValido(\"a.b+c@dominio.ec\") → con punto y +",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "correoValido(\"a.b+c@dominio.ec\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-MAIL-OK3",
+        "nivel": "UNITARIA",
+        "nombre": "correoValido(\"qa_1@sub.dominio.com.ec\") → subdominios",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "correoValido(\"qa_1@sub.dominio.com.ec\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-MAIL-NO1",
+        "nivel": "UNITARIA",
+        "nombre": "correoValido(\"sin-arroba.com\") → sin @",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "correoValido(\"sin-arroba.com\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-MAIL-NO2",
+        "nivel": "UNITARIA",
+        "nombre": "correoValido(\"a@b\") → sin dominio de nivel superior",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "correoValido(\"a@b\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-MAIL-NO3",
+        "nivel": "UNITARIA",
+        "nombre": "correoValido(\"a@b.c\") → TLD de 1 letra",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "correoValido(\"a@b.c\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-MAIL-NO4",
+        "nivel": "UNITARIA",
+        "nombre": "correoValido(\"@x.com\") → sin usuario",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "correoValido(\"@x.com\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-MAIL-NO5",
+        "nivel": "UNITARIA",
+        "nombre": "correoValido(\"a b@x.com\") → con espacio",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "correoValido(\"a b@x.com\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-MAIL-NO6",
+        "nivel": "UNITARIA",
+        "nombre": "correoValido(\"\") → vacío",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "correoValido(\"\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-FECHA-OK1",
+        "nivel": "UNITARIA",
+        "nombre": "isRealDate(\"2026-02-28\") → fecha normal",
+        "esperado": "ACEPTA",
+        "ms": 3,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "isRealDate(\"2026-02-28\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-FECHA-OK2",
+        "nivel": "UNITARIA",
+        "nombre": "isRealDate(\"2024-02-29\") → año bisiesto",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "isRealDate(\"2024-02-29\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-FECHA-NO1",
+        "nivel": "UNITARIA",
+        "nombre": "isRealDate(\"2026-02-30\") → 30 de febrero",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "isRealDate(\"2026-02-30\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-FECHA-NO2",
+        "nivel": "UNITARIA",
+        "nombre": "isRealDate(\"2026-02-29\") → 29 de febrero sin bisiesto",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "isRealDate(\"2026-02-29\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-FECHA-NO3",
+        "nivel": "UNITARIA",
+        "nombre": "isRealDate(\"2026-13-01\") → mes 13",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "isRealDate(\"2026-13-01\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-FECHA-NO4",
+        "nivel": "UNITARIA",
+        "nombre": "isRealDate(\"hoy\") → texto",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "isRealDate(\"hoy\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-FECHA-NO5",
+        "nivel": "UNITARIA",
+        "nombre": "isRealDate(\"2026-1-5\") → formato sin ceros",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "isRealDate(\"2026-1-5\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-HORA-1",
+        "nivel": "UNITARIA",
+        "nombre": "parseTime(\"09:00\") → 09:00",
+        "esperado": "ACEPTA",
+        "ms": 1,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "→ \"09:00\"",
+        "motivo": ""
+      },
+      {
+        "id": "U-HORA-2",
+        "nivel": "UNITARIA",
+        "nombre": "parseTime(\"10:30 PM\") → 22:30",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "→ \"22:30\"",
+        "motivo": ""
+      },
+      {
+        "id": "U-HORA-3",
+        "nivel": "UNITARIA",
+        "nombre": "parseTime(\"10:30 a.m.\") → 10:30",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "→ \"10:30\"",
+        "motivo": ""
+      },
+      {
+        "id": "U-HORA-4",
+        "nivel": "UNITARIA",
+        "nombre": "parseTime(\"1030\") → 10:30",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "→ \"10:30\"",
+        "motivo": ""
+      },
+      {
+        "id": "U-HORA-5",
+        "nivel": "UNITARIA",
+        "nombre": "parseTime(\"12:00 am\") → 00:00",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "→ \"00:00\"",
+        "motivo": ""
+      },
+      {
+        "id": "U-HORA-6",
+        "nivel": "UNITARIA",
+        "nombre": "parseTime(\"25:00\") → rechazada",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "→ null",
+        "motivo": ""
+      },
+      {
+        "id": "U-HORA-7",
+        "nivel": "UNITARIA",
+        "nombre": "parseTime(\"10:75\") → rechazada",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "→ null",
+        "motivo": ""
+      },
+      {
+        "id": "U-HORA-8",
+        "nivel": "UNITARIA",
+        "nombre": "parseTime(\"abc\") → rechazada",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "→ null",
+        "motivo": ""
+      },
+      {
+        "id": "U-HORA-9",
+        "nivel": "UNITARIA",
+        "nombre": "parseTime(\"13:00 pm\") → rechazada",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "→ null",
+        "motivo": ""
+      },
+      {
+        "id": "U-SLOT-1",
+        "nivel": "UNITARIA",
+        "nombre": "parseSlot(\"slot-20261120-0900\")",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "{\"date\":\"2026-11-20\",\"time\":\"09:00\"}",
+        "motivo": ""
+      },
+      {
+        "id": "U-SLOT-2",
+        "nivel": "UNITARIA",
+        "nombre": "parseSlot(\"slot-20261231-2359\")",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "{\"date\":\"2026-12-31\",\"time\":\"23:59\"}",
+        "motivo": ""
+      },
+      {
+        "id": "U-SLOT-3",
+        "nivel": "UNITARIA",
+        "nombre": "parseSlot(\"basura\")",
+        "esperado": "RECHAZA",
+        "ms": 1,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "null",
+        "motivo": ""
+      },
+      {
+        "id": "U-SLOT-4",
+        "nivel": "UNITARIA",
+        "nombre": "parseSlot(\"slot-20260230-0900\")",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "null",
+        "motivo": ""
+      },
+      {
+        "id": "U-SLOT-5",
+        "nivel": "UNITARIA",
+        "nombre": "parseSlot(\"slot-20261120-2575\")",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "null",
+        "motivo": ""
+      },
+      {
+        "id": "U-SLOT-ID",
+        "nivel": "UNITARIA",
+        "nombre": "slotId(\"2026-11-20\",\"09:00\") ↔ parseSlot (ida y vuelta)",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "slot-20261120-0900 → {\"date\":\"2026-11-20\",\"time\":\"09:00\"}",
+        "motivo": ""
+      },
+      {
+        "id": "U-PAG-1",
+        "nivel": "UNITARIA",
+        "nombre": "pageQuery({\"page\":\"2\",\"limit\":\"10\"})",
+        "esperado": "ACEPTA",
+        "ms": 2,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "{\"page\":2,\"limit\":10,\"offset\":10}",
+        "motivo": ""
+      },
+      {
+        "id": "U-PAG-2",
+        "nivel": "UNITARIA",
+        "nombre": "pageQuery({})",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "{\"page\":1,\"limit\":10,\"offset\":0}",
+        "motivo": ""
+      },
+      {
+        "id": "U-PAG-3",
+        "nivel": "UNITARIA",
+        "nombre": "pageQuery({\"limit\":\"0\"})",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "limit debe ser un entero entre 1 y 50.",
+        "motivo": ""
+      },
+      {
+        "id": "U-PAG-4",
+        "nivel": "UNITARIA",
+        "nombre": "pageQuery({\"page\":\"-1\"})",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "page debe ser un entero ≥ 1.",
+        "motivo": ""
+      },
+      {
+        "id": "U-PAG-5",
+        "nivel": "UNITARIA",
+        "nombre": "pageQuery({\"limit\":\"51\"})",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "limit debe ser un entero entre 1 y 50.",
+        "motivo": ""
+      },
+      {
+        "id": "U-PAG-6",
+        "nivel": "UNITARIA",
+        "nombre": "pageQuery({\"page\":\"1.5\"})",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "page debe ser un entero ≥ 1.",
+        "motivo": ""
+      },
+      {
+        "id": "U-PAG-META",
+        "nivel": "UNITARIA",
+        "nombre": "pageMeta(25, página 2 de 10) → 3 páginas",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "{\"total_results\":25,\"page\":2,\"limit\":10,\"total_pages\":3,\"next_cursor\":\"eyJvZmZzZXQiOjIwfQ==\"}",
+        "motivo": ""
+      },
+      {
+        "id": "U-LIKE",
+        "nivel": "UNITARIA",
+        "nombre": "escapeLike(\"50%_off\") neutraliza comodines SQL",
+        "esperado": "ACEPTA",
+        "ms": 1,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "50\\%\\_off\\\\",
+        "motivo": ""
+      },
+      {
+        "id": "I-01",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /health responde UP",
+        "esperado": "ACEPTA",
+        "ms": 473,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-02",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /atracciones?limit=2 devuelve página con metadatos",
+        "esperado": "ACEPTA",
+        "ms": 463,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-03",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /atracciones?q=quito filtra por texto",
+        "esperado": "ACEPTA",
+        "ms": 492,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-04",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /atracciones?q=zzzxxqq (sin coincidencias) devuelve lista vacía",
+        "esperado": "ACEPTA",
+        "ms": 409,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-05",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /atracciones/{id} de una atracción existente",
+        "esperado": "ACEPTA",
+        "ms": 970,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-06",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /atracciones/{id}/disponibilidad con fecha futura",
+        "esperado": "ACEPTA",
+        "ms": 572,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-07",
+        "nivel": "INTEGRACION",
+        "nombre": "Disponibilidad de una fecha pasada (válida) responde sin turnos",
+        "esperado": "ACEPTA",
+        "ms": 582,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-08",
+        "nivel": "INTEGRACION",
+        "nombre": "La documentación de la API está publicada (/api/docs)",
+        "esperado": "ACEPTA",
+        "ms": 320,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-09",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /atracciones/NOEXISTE999 → no encontrada",
+        "esperado": "RECHAZA",
+        "ms": 378,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 404",
+        "motivo": ""
+      },
+      {
+        "id": "I-10",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /atracciones?limit=0 → solicitud inválida",
+        "esperado": "RECHAZA",
+        "ms": 315,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 400",
+        "motivo": ""
+      },
+      {
+        "id": "I-11",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /atracciones?page=-1 → solicitud inválida",
+        "esperado": "RECHAZA",
+        "ms": 329,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 400",
+        "motivo": ""
+      },
+      {
+        "id": "I-12",
+        "nivel": "INTEGRACION",
+        "nombre": "Disponibilidad con fecha inexistente (no-es-fecha) → 400",
+        "esperado": "RECHAZA",
+        "ms": 315,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 400",
+        "motivo": ""
+      },
+      {
+        "id": "I-13",
+        "nivel": "INTEGRACION",
+        "nombre": "Disponibilidad sin el parámetro date → 400",
+        "esperado": "RECHAZA",
+        "ms": 322,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 400",
+        "motivo": ""
+      },
+      {
+        "id": "I-14",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /admin/reservas sin credenciales → 401",
+        "esperado": "RECHAZA",
+        "ms": 364,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 401",
+        "motivo": ""
+      },
+      {
+        "id": "I-15",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /admin/personas sin credenciales → 401",
+        "esperado": "RECHAZA",
+        "ms": 348,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 401",
+        "motivo": ""
+      },
+      {
+        "id": "I-16",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /admin/webhooks/suscripciones sin credenciales → 401",
+        "esperado": "RECHAZA",
+        "ms": 315,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 401",
+        "motivo": ""
+      },
+      {
+        "id": "I-17",
+        "nivel": "INTEGRACION",
+        "nombre": "POST /atracciones/reservas sin credenciales → 401",
+        "esperado": "RECHAZA",
+        "ms": 318,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 401",
+        "motivo": ""
+      },
+      {
+        "id": "I-18",
+        "nivel": "INTEGRACION",
+        "nombre": "POST /auth/login con credenciales falsas → 401",
+        "esperado": "RECHAZA",
+        "ms": 377,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 401",
+        "motivo": ""
+      },
+      {
+        "id": "I-19",
+        "nivel": "INTEGRACION",
+        "nombre": "POST /auth/login sin datos → 400",
+        "esperado": "RECHAZA",
+        "ms": 332,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 400",
+        "motivo": ""
+      },
+      {
+        "id": "I-20",
+        "nivel": "INTEGRACION",
+        "nombre": "POST /auth/register con correo y clave inválidos → 400 (no crea cuenta)",
+        "esperado": "RECHAZA",
+        "ms": 315,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 400",
+        "motivo": ""
+      },
+      {
+        "id": "I-21",
+        "nivel": "INTEGRACION",
+        "nombre": "Con clave de socio: reserva sin datos del cliente → rechazada (no crea nada)",
+        "esperado": "RECHAZA",
+        "ms": 324,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 400",
+        "motivo": ""
+      },
+      {
+        "id": "I-22",
+        "nivel": "INTEGRACION",
+        "nombre": "Con clave de socio: consultar una reserva inexistente → 404",
+        "esperado": "RECHAZA",
+        "ms": 385,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 404",
+        "motivo": ""
+      },
+      {
+        "id": "I-23",
+        "nivel": "INTEGRACION",
+        "nombre": "Con clave de socio: reserva con cédula inválida → rechazada (no crea nada)",
+        "esperado": "RECHAZA",
+        "ms": 4078,
+        "omitido": "no hay un turno con cupo para probar"
+      },
+      {
+        "id": "I-24",
+        "nivel": "INTEGRACION",
+        "nombre": "Administrador: login y GET /admin/reservas responde 200",
+        "esperado": "ACEPTA",
+        "ms": 513,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-25",
+        "nivel": "INTEGRACION",
+        "nombre": "Administrador: GET /admin/personas (usuarios) responde 200",
+        "esperado": "ACEPTA",
+        "ms": 429,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-26",
+        "nivel": "INTEGRACION",
+        "nombre": "Administrador: GET /admin/webhooks/suscripciones responde 200",
+        "esperado": "ACEPTA",
+        "ms": 397,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-27",
+        "nivel": "INTEGRACION",
+        "nombre": "Administrador: GET /admin/webhooks/entregas responde 200 con resumen",
+        "esperado": "ACEPTA",
+        "ms": 443,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-28",
+        "nivel": "INTEGRACION",
+        "nombre": "Administrador: crear webhook con URL interna (SSRF 169.254.x) → rechazado",
+        "esperado": "RECHAZA",
+        "ms": 385,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 400",
+        "motivo": ""
+      },
+      {
+        "id": "E-FLUJO1",
+        "nivel": "E2E",
+        "nombre": "Flujo completo de consulta #1: catálogo → detalle → disponibilidad (coherentes)",
+        "esperado": "ACEPTA",
+        "ms": 1560,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "Tour Centro Histórico de Quito: 0 turno(s)",
+        "motivo": ""
+      },
+      {
+        "id": "E-FLUJO2",
+        "nivel": "E2E",
+        "nombre": "Flujo completo de consulta #2: catálogo → detalle → disponibilidad (coherentes)",
+        "esperado": "ACEPTA",
+        "ms": 1580,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "Atracciones Ecuador - Sabado Prueba: 0 turno(s)",
+        "motivo": ""
+      },
+      {
+        "id": "E-FLUJO3",
+        "nivel": "E2E",
+        "nombre": "Flujo completo de consulta #3: catálogo → detalle → disponibilidad (coherentes)",
+        "esperado": "ACEPTA",
+        "ms": 1592,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "Atracciones Ecuador Lunes: 0 turno(s)",
+        "motivo": ""
+      },
+      {
+        "id": "E-FLUJO-NOEXISTE",
+        "nivel": "E2E",
+        "nombre": "Flujo con atracción inexistente: el detalle y la disponibilidad se rechazan",
+        "esperado": "RECHAZA",
+        "ms": 774,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "detalle 404 · disponibilidad 404",
+        "motivo": ""
+      },
+      {
+        "id": "E-FRONT-HTML",
+        "nivel": "E2E",
+        "nombre": "La web publicada responde con la aplicación React (index.html con #root)",
+        "esperado": "ACEPTA",
+        "ms": 340,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "E-FRONT-JS",
+        "nivel": "E2E",
+        "nombre": "El script principal de la web se descarga correctamente",
+        "esperado": "ACEPTA",
+        "ms": 938,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "/assets/index-BhlpFOf0.js → HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "E-FRONT-ASSET-NO",
+        "nivel": "E2E",
+        "nombre": "Un archivo estático inexistente no se sirve como si existiera",
+        "esperado": "RECHAZA",
+        "ms": 317,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 404",
+        "motivo": ""
+      },
+      {
+        "id": "E-ADMIN-SIN-SESION",
+        "nivel": "E2E",
+        "nombre": "Recorrido sin sesión: el panel de administración no entrega datos",
+        "esperado": "RECHAZA",
+        "ms": 680,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "estados 401/401/401",
+        "motivo": ""
+      },
+      {
+        "id": "E-RESERVA-CANCELA",
+        "nivel": "E2E",
+        "nombre": "Reserva de punta a punta: reservar → idempotencia → consultar → cupo baja → cancelar → cupo se restituye",
+        "esperado": "ACEPTA",
+        "ms": 4084,
+        "omitido": "no hay turno con al menos 2 cupos"
+      },
+      {
+        "id": "E-RESERVA-EXCESO",
+        "nivel": "E2E",
+        "nombre": "Reservar más personas que los cupos disponibles se rechaza y no crea reserva",
+        "esperado": "RECHAZA",
+        "ms": 4324,
+        "omitido": "no hay turnos con cupo"
+      },
+      {
+        "id": "E-UI-HOME",
+        "nivel": "E2E",
+        "nombre": "[navegador] La página principal muestra tarjetas del catálogo",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "omitido": "Playwright no está instalado (opcional): cd pruebas && npm init -y && npm i playwright && npx playwright install chromium"
+      },
+      {
+        "id": "E-UI-DETALLE",
+        "nivel": "E2E",
+        "nombre": "[navegador] Al abrir una tarjeta se muestra el detalle con su título",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "omitido": "Playwright no está instalado (opcional): cd pruebas && npm init -y && npm i playwright && npx playwright install chromium"
+      },
+      {
+        "id": "E-UI-MOVIL",
+        "nivel": "E2E",
+        "nombre": "[navegador] En un móvil (390 px) la página principal no se desborda horizontalmente",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "omitido": "Playwright no está instalado (opcional): cd pruebas && npm init -y && npm i playwright && npx playwright install chromium"
+      },
+      {
+        "id": "E-UI-BUSCA-VACIO",
+        "nivel": "E2E",
+        "nombre": "[navegador] Buscar un texto sin coincidencias no muestra tarjetas",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "omitido": "Playwright no está instalado (opcional): cd pruebas && npm init -y && npm i playwright && npx playwright install chromium"
+      },
+      {
+        "id": "E-UI-LOGIN-MALO",
+        "nivel": "E2E",
+        "nombre": "[navegador] Un login con credenciales falsas no inicia sesión y muestra error",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "omitido": "Playwright no está instalado (opcional): cd pruebas && npm init -y && npm i playwright && npx playwright install chromium"
+      },
+      {
+        "id": "E-UI-ADMIN-REDIR",
+        "nivel": "E2E",
+        "nombre": "[navegador] Entrar a /admin sin sesión redirige al login de administración",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "omitido": "Playwright no está instalado (opcional): cd pruebas && npm init -y && npm i playwright && npx playwright install chromium"
+      },
+      {
+        "id": "E-UI-RUTA-NO",
+        "nivel": "E2E",
+        "nombre": "[navegador] Una ruta inexistente muestra \"Página no encontrada\"",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "omitido": "Playwright no está instalado (opcional): cd pruebas && npm init -y && npm i playwright && npx playwright install chromium"
+      },
+      {
+        "id": "E-UI-ADMIN-PANEL",
+        "nivel": "E2E",
+        "nombre": "[navegador] Administrador: inicia sesión y ve el menú de administración sin \"Mis reservas\"",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "omitido": "Playwright no está instalado (opcional): cd pruebas && npm init -y && npm i playwright && npx playwright install chromium"
+      },
+      {
+        "id": "E-UI-ADMIN-RESERVAS",
+        "nivel": "E2E",
+        "nombre": "[navegador] Administrador: Reservas y check-in carga y se actualiza solo",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "omitido": "Playwright no está instalado (opcional): cd pruebas && npm init -y && npm i playwright && npx playwright install chromium"
+      }
+    ],
+    [
+      {
+        "id": "U-CED-OK1",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"1700000019\") → cédula válida (Pichincha)",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "cedulaValida(\"1700000019\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-OK2",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"0100000025\") → cédula válida (Azuay)",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "cedulaValida(\"0100000025\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-OK3",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"2400000036\") → cédula válida (Santa Elena)",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "cedulaValida(\"2400000036\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-OK4",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"3000000046\") → cédula válida (ecuatoriano en el exterior)",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "cedulaValida(\"3000000046\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-OK5",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"1712345675\") → cédula válida",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "cedulaValida(\"1712345675\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-NO1",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"1700000010\") → dígito verificador incorrecto",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "cedulaValida(\"1700000010\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-NO2",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"2500000016\") → provincia 25 inexistente",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "cedulaValida(\"2500000016\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-NO3",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"1760000016\") → tercer dígito 6",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "cedulaValida(\"1760000016\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-NO4",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"0000000000\") → solo ceros",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "cedulaValida(\"0000000000\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-NO5",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"123\") → muy corta",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "cedulaValida(\"123\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-NO6",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"abcdefghij\") → letras",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "cedulaValida(\"abcdefghij\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-NO7",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"17000000161\") → once dígitos",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "cedulaValida(\"17000000161\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-CED-NO8",
+        "nivel": "UNITARIA",
+        "nombre": "cedulaValida(\"\") → vacía",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "cedulaValida(\"\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-TEL-OK1",
+        "nivel": "UNITARIA",
+        "nombre": "telefonoValido(\"0991234567\") → celular",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "telefonoValido(\"0991234567\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-TEL-OK2",
+        "nivel": "UNITARIA",
+        "nombre": "telefonoValido(\"+593991234567\") → internacional",
+        "esperado": "ACEPTA",
+        "ms": 1,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "telefonoValido(\"+593991234567\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-TEL-OK3",
+        "nivel": "UNITARIA",
+        "nombre": "telefonoValido(\"099 123 4567\") → con espacios",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "telefonoValido(\"099 123 4567\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-TEL-OK4",
+        "nivel": "UNITARIA",
+        "nombre": "telefonoValido(\"099-123-4567\") → con guiones",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "telefonoValido(\"099-123-4567\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-TEL-NO1",
+        "nivel": "UNITARIA",
+        "nombre": "telefonoValido(\"123\") → muy corto",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "telefonoValido(\"123\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-TEL-NO2",
+        "nivel": "UNITARIA",
+        "nombre": "telefonoValido(\"0891234567\") → no empieza con 09",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "telefonoValido(\"0891234567\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-TEL-NO3",
+        "nivel": "UNITARIA",
+        "nombre": "telefonoValido(\"09912345\") → incompleto",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "telefonoValido(\"09912345\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-TEL-NO4",
+        "nivel": "UNITARIA",
+        "nombre": "telefonoValido(\"\") → vacío",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "telefonoValido(\"\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-TEL-NO5",
+        "nivel": "UNITARIA",
+        "nombre": "telefonoValido(\"abcdefghij\") → letras",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "telefonoValido(\"abcdefghij\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-TEL-NO6",
+        "nivel": "UNITARIA",
+        "nombre": "telefonoValido(\"+12\") → internacional muy corto",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "telefonoValido(\"+12\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-MAIL-OK1",
+        "nivel": "UNITARIA",
+        "nombre": "correoValido(\"ali@gmail.com\") → simple",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "correoValido(\"ali@gmail.com\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-MAIL-OK2",
+        "nivel": "UNITARIA",
+        "nombre": "correoValido(\"a.b+c@dominio.ec\") → con punto y +",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "correoValido(\"a.b+c@dominio.ec\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-MAIL-OK3",
+        "nivel": "UNITARIA",
+        "nombre": "correoValido(\"qa_1@sub.dominio.com.ec\") → subdominios",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "correoValido(\"qa_1@sub.dominio.com.ec\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-MAIL-NO1",
+        "nivel": "UNITARIA",
+        "nombre": "correoValido(\"sin-arroba.com\") → sin @",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "correoValido(\"sin-arroba.com\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-MAIL-NO2",
+        "nivel": "UNITARIA",
+        "nombre": "correoValido(\"a@b\") → sin dominio de nivel superior",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "correoValido(\"a@b\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-MAIL-NO3",
+        "nivel": "UNITARIA",
+        "nombre": "correoValido(\"a@b.c\") → TLD de 1 letra",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "correoValido(\"a@b.c\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-MAIL-NO4",
+        "nivel": "UNITARIA",
+        "nombre": "correoValido(\"@x.com\") → sin usuario",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "correoValido(\"@x.com\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-MAIL-NO5",
+        "nivel": "UNITARIA",
+        "nombre": "correoValido(\"a b@x.com\") → con espacio",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "correoValido(\"a b@x.com\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-MAIL-NO6",
+        "nivel": "UNITARIA",
+        "nombre": "correoValido(\"\") → vacío",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "correoValido(\"\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-FECHA-OK1",
+        "nivel": "UNITARIA",
+        "nombre": "isRealDate(\"2026-02-28\") → fecha normal",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "isRealDate(\"2026-02-28\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-FECHA-OK2",
+        "nivel": "UNITARIA",
+        "nombre": "isRealDate(\"2024-02-29\") → año bisiesto",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "isRealDate(\"2024-02-29\") → true",
+        "motivo": ""
+      },
+      {
+        "id": "U-FECHA-NO1",
+        "nivel": "UNITARIA",
+        "nombre": "isRealDate(\"2026-02-30\") → 30 de febrero",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "isRealDate(\"2026-02-30\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-FECHA-NO2",
+        "nivel": "UNITARIA",
+        "nombre": "isRealDate(\"2026-02-29\") → 29 de febrero sin bisiesto",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "isRealDate(\"2026-02-29\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-FECHA-NO3",
+        "nivel": "UNITARIA",
+        "nombre": "isRealDate(\"2026-13-01\") → mes 13",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "isRealDate(\"2026-13-01\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-FECHA-NO4",
+        "nivel": "UNITARIA",
+        "nombre": "isRealDate(\"hoy\") → texto",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "isRealDate(\"hoy\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-FECHA-NO5",
+        "nivel": "UNITARIA",
+        "nombre": "isRealDate(\"2026-1-5\") → formato sin ceros",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "isRealDate(\"2026-1-5\") → false",
+        "motivo": ""
+      },
+      {
+        "id": "U-HORA-1",
+        "nivel": "UNITARIA",
+        "nombre": "parseTime(\"09:00\") → 09:00",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "→ \"09:00\"",
+        "motivo": ""
+      },
+      {
+        "id": "U-HORA-2",
+        "nivel": "UNITARIA",
+        "nombre": "parseTime(\"10:30 PM\") → 22:30",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "→ \"22:30\"",
+        "motivo": ""
+      },
+      {
+        "id": "U-HORA-3",
+        "nivel": "UNITARIA",
+        "nombre": "parseTime(\"10:30 a.m.\") → 10:30",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "→ \"10:30\"",
+        "motivo": ""
+      },
+      {
+        "id": "U-HORA-4",
+        "nivel": "UNITARIA",
+        "nombre": "parseTime(\"1030\") → 10:30",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "→ \"10:30\"",
+        "motivo": ""
+      },
+      {
+        "id": "U-HORA-5",
+        "nivel": "UNITARIA",
+        "nombre": "parseTime(\"12:00 am\") → 00:00",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "→ \"00:00\"",
+        "motivo": ""
+      },
+      {
+        "id": "U-HORA-6",
+        "nivel": "UNITARIA",
+        "nombre": "parseTime(\"25:00\") → rechazada",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "→ null",
+        "motivo": ""
+      },
+      {
+        "id": "U-HORA-7",
+        "nivel": "UNITARIA",
+        "nombre": "parseTime(\"10:75\") → rechazada",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "→ null",
+        "motivo": ""
+      },
+      {
+        "id": "U-HORA-8",
+        "nivel": "UNITARIA",
+        "nombre": "parseTime(\"abc\") → rechazada",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "→ null",
+        "motivo": ""
+      },
+      {
+        "id": "U-HORA-9",
+        "nivel": "UNITARIA",
+        "nombre": "parseTime(\"13:00 pm\") → rechazada",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "→ null",
+        "motivo": ""
+      },
+      {
+        "id": "U-SLOT-1",
+        "nivel": "UNITARIA",
+        "nombre": "parseSlot(\"slot-20261120-0900\")",
+        "esperado": "ACEPTA",
+        "ms": 1,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "{\"date\":\"2026-11-20\",\"time\":\"09:00\"}",
+        "motivo": ""
+      },
+      {
+        "id": "U-SLOT-2",
+        "nivel": "UNITARIA",
+        "nombre": "parseSlot(\"slot-20261231-2359\")",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "{\"date\":\"2026-12-31\",\"time\":\"23:59\"}",
+        "motivo": ""
+      },
+      {
+        "id": "U-SLOT-3",
+        "nivel": "UNITARIA",
+        "nombre": "parseSlot(\"basura\")",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "null",
+        "motivo": ""
+      },
+      {
+        "id": "U-SLOT-4",
+        "nivel": "UNITARIA",
+        "nombre": "parseSlot(\"slot-20260230-0900\")",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "null",
+        "motivo": ""
+      },
+      {
+        "id": "U-SLOT-5",
+        "nivel": "UNITARIA",
+        "nombre": "parseSlot(\"slot-20261120-2575\")",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "null",
+        "motivo": ""
+      },
+      {
+        "id": "U-SLOT-ID",
+        "nivel": "UNITARIA",
+        "nombre": "slotId(\"2026-11-20\",\"09:00\") ↔ parseSlot (ida y vuelta)",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "slot-20261120-0900 → {\"date\":\"2026-11-20\",\"time\":\"09:00\"}",
+        "motivo": ""
+      },
+      {
+        "id": "U-PAG-1",
+        "nivel": "UNITARIA",
+        "nombre": "pageQuery({\"page\":\"2\",\"limit\":\"10\"})",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "{\"page\":2,\"limit\":10,\"offset\":10}",
+        "motivo": ""
+      },
+      {
+        "id": "U-PAG-2",
+        "nivel": "UNITARIA",
+        "nombre": "pageQuery({})",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "{\"page\":1,\"limit\":10,\"offset\":0}",
+        "motivo": ""
+      },
+      {
+        "id": "U-PAG-3",
+        "nivel": "UNITARIA",
+        "nombre": "pageQuery({\"limit\":\"0\"})",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "limit debe ser un entero entre 1 y 50.",
+        "motivo": ""
+      },
+      {
+        "id": "U-PAG-4",
+        "nivel": "UNITARIA",
+        "nombre": "pageQuery({\"page\":\"-1\"})",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "page debe ser un entero ≥ 1.",
+        "motivo": ""
+      },
+      {
+        "id": "U-PAG-5",
+        "nivel": "UNITARIA",
+        "nombre": "pageQuery({\"limit\":\"51\"})",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "limit debe ser un entero entre 1 y 50.",
+        "motivo": ""
+      },
+      {
+        "id": "U-PAG-6",
+        "nivel": "UNITARIA",
+        "nombre": "pageQuery({\"page\":\"1.5\"})",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "page debe ser un entero ≥ 1.",
+        "motivo": ""
+      },
+      {
+        "id": "U-PAG-META",
+        "nivel": "UNITARIA",
+        "nombre": "pageMeta(25, página 2 de 10) → 3 páginas",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "{\"total_results\":25,\"page\":2,\"limit\":10,\"total_pages\":3,\"next_cursor\":\"eyJvZmZzZXQiOjIwfQ==\"}",
+        "motivo": ""
+      },
+      {
+        "id": "U-LIKE",
+        "nivel": "UNITARIA",
+        "nombre": "escapeLike(\"50%_off\") neutraliza comodines SQL",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "50\\%\\_off\\\\",
+        "motivo": ""
+      },
+      {
+        "id": "I-01",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /health responde UP",
+        "esperado": "ACEPTA",
+        "ms": 920,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-02",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /atracciones?limit=2 devuelve página con metadatos",
+        "esperado": "ACEPTA",
+        "ms": 454,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-03",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /atracciones?q=quito filtra por texto",
+        "esperado": "ACEPTA",
+        "ms": 486,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-04",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /atracciones?q=zzzxxqq (sin coincidencias) devuelve lista vacía",
+        "esperado": "ACEPTA",
+        "ms": 427,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-05",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /atracciones/{id} de una atracción existente",
+        "esperado": "ACEPTA",
+        "ms": 552,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-06",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /atracciones/{id}/disponibilidad con fecha futura",
+        "esperado": "ACEPTA",
+        "ms": 605,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-07",
+        "nivel": "INTEGRACION",
+        "nombre": "Disponibilidad de una fecha pasada (válida) responde sin turnos",
+        "esperado": "ACEPTA",
+        "ms": 628,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-08",
+        "nivel": "INTEGRACION",
+        "nombre": "La documentación de la API está publicada (/api/docs)",
+        "esperado": "ACEPTA",
+        "ms": 368,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-09",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /atracciones/NOEXISTE999 → no encontrada",
+        "esperado": "RECHAZA",
+        "ms": 387,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 404",
+        "motivo": ""
+      },
+      {
+        "id": "I-10",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /atracciones?limit=0 → solicitud inválida",
+        "esperado": "RECHAZA",
+        "ms": 369,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 400",
+        "motivo": ""
+      },
+      {
+        "id": "I-11",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /atracciones?page=-1 → solicitud inválida",
+        "esperado": "RECHAZA",
+        "ms": 334,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 400",
+        "motivo": ""
+      },
+      {
+        "id": "I-12",
+        "nivel": "INTEGRACION",
+        "nombre": "Disponibilidad con fecha inexistente (no-es-fecha) → 400",
+        "esperado": "RECHAZA",
+        "ms": 314,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 400",
+        "motivo": ""
+      },
+      {
+        "id": "I-13",
+        "nivel": "INTEGRACION",
+        "nombre": "Disponibilidad sin el parámetro date → 400",
+        "esperado": "RECHAZA",
+        "ms": 332,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 400",
+        "motivo": ""
+      },
+      {
+        "id": "I-14",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /admin/reservas sin credenciales → 401",
+        "esperado": "RECHAZA",
+        "ms": 342,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 401",
+        "motivo": ""
+      },
+      {
+        "id": "I-15",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /admin/personas sin credenciales → 401",
+        "esperado": "RECHAZA",
+        "ms": 355,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 401",
+        "motivo": ""
+      },
+      {
+        "id": "I-16",
+        "nivel": "INTEGRACION",
+        "nombre": "GET /admin/webhooks/suscripciones sin credenciales → 401",
+        "esperado": "RECHAZA",
+        "ms": 331,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 401",
+        "motivo": ""
+      },
+      {
+        "id": "I-17",
+        "nivel": "INTEGRACION",
+        "nombre": "POST /atracciones/reservas sin credenciales → 401",
+        "esperado": "RECHAZA",
+        "ms": 376,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 401",
+        "motivo": ""
+      },
+      {
+        "id": "I-18",
+        "nivel": "INTEGRACION",
+        "nombre": "POST /auth/login con credenciales falsas → 401",
+        "esperado": "RECHAZA",
+        "ms": 399,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 401",
+        "motivo": ""
+      },
+      {
+        "id": "I-19",
+        "nivel": "INTEGRACION",
+        "nombre": "POST /auth/login sin datos → 400",
+        "esperado": "RECHAZA",
+        "ms": 328,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 400",
+        "motivo": ""
+      },
+      {
+        "id": "I-20",
+        "nivel": "INTEGRACION",
+        "nombre": "POST /auth/register con correo y clave inválidos → 400 (no crea cuenta)",
+        "esperado": "RECHAZA",
+        "ms": 335,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 400",
+        "motivo": ""
+      },
+      {
+        "id": "I-21",
+        "nivel": "INTEGRACION",
+        "nombre": "Con clave de socio: reserva sin datos del cliente → rechazada (no crea nada)",
+        "esperado": "RECHAZA",
+        "ms": 326,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 400",
+        "motivo": ""
+      },
+      {
+        "id": "I-22",
+        "nivel": "INTEGRACION",
+        "nombre": "Con clave de socio: consultar una reserva inexistente → 404",
+        "esperado": "RECHAZA",
+        "ms": 421,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 404",
+        "motivo": ""
+      },
+      {
+        "id": "I-23",
+        "nivel": "INTEGRACION",
+        "nombre": "Con clave de socio: reserva con cédula inválida → rechazada (no crea nada)",
+        "esperado": "RECHAZA",
+        "ms": 4152,
+        "omitido": "no hay un turno con cupo para probar"
+      },
+      {
+        "id": "I-24",
+        "nivel": "INTEGRACION",
+        "nombre": "Administrador: login y GET /admin/reservas responde 200",
+        "esperado": "ACEPTA",
+        "ms": 521,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-25",
+        "nivel": "INTEGRACION",
+        "nombre": "Administrador: GET /admin/personas (usuarios) responde 200",
+        "esperado": "ACEPTA",
+        "ms": 390,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-26",
+        "nivel": "INTEGRACION",
+        "nombre": "Administrador: GET /admin/webhooks/suscripciones responde 200",
+        "esperado": "ACEPTA",
+        "ms": 401,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-27",
+        "nivel": "INTEGRACION",
+        "nombre": "Administrador: GET /admin/webhooks/entregas responde 200 con resumen",
+        "esperado": "ACEPTA",
+        "ms": 448,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "I-28",
+        "nivel": "INTEGRACION",
+        "nombre": "Administrador: crear webhook con URL interna (SSRF 169.254.x) → rechazado",
+        "esperado": "RECHAZA",
+        "ms": 386,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 400",
+        "motivo": ""
+      },
+      {
+        "id": "E-FLUJO1",
+        "nivel": "E2E",
+        "nombre": "Flujo completo de consulta #1: catálogo → detalle → disponibilidad (coherentes)",
+        "esperado": "ACEPTA",
+        "ms": 1584,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "Tour Centro Histórico de Quito: 0 turno(s)",
+        "motivo": ""
+      },
+      {
+        "id": "E-FLUJO2",
+        "nivel": "E2E",
+        "nombre": "Flujo completo de consulta #2: catálogo → detalle → disponibilidad (coherentes)",
+        "esperado": "ACEPTA",
+        "ms": 1575,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "Atracciones Ecuador - Sabado Prueba: 0 turno(s)",
+        "motivo": ""
+      },
+      {
+        "id": "E-FLUJO3",
+        "nivel": "E2E",
+        "nombre": "Flujo completo de consulta #3: catálogo → detalle → disponibilidad (coherentes)",
+        "esperado": "ACEPTA",
+        "ms": 1581,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "Atracciones Ecuador Lunes: 0 turno(s)",
+        "motivo": ""
+      },
+      {
+        "id": "E-FLUJO-NOEXISTE",
+        "nivel": "E2E",
+        "nombre": "Flujo con atracción inexistente: el detalle y la disponibilidad se rechazan",
+        "esperado": "RECHAZA",
+        "ms": 822,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "detalle 404 · disponibilidad 404",
+        "motivo": ""
+      },
+      {
+        "id": "E-FRONT-HTML",
+        "nivel": "E2E",
+        "nombre": "La web publicada responde con la aplicación React (index.html con #root)",
+        "esperado": "ACEPTA",
+        "ms": 325,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "E-FRONT-JS",
+        "nivel": "E2E",
+        "nombre": "El script principal de la web se descarga correctamente",
+        "esperado": "ACEPTA",
+        "ms": 1003,
+        "observado": "ACEPTA",
+        "ok": true,
+        "detalle": "/assets/index-BhlpFOf0.js → HTTP 200",
+        "motivo": ""
+      },
+      {
+        "id": "E-FRONT-ASSET-NO",
+        "nivel": "E2E",
+        "nombre": "Un archivo estático inexistente no se sirve como si existiera",
+        "esperado": "RECHAZA",
+        "ms": 331,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "HTTP 404",
+        "motivo": ""
+      },
+      {
+        "id": "E-ADMIN-SIN-SESION",
+        "nivel": "E2E",
+        "nombre": "Recorrido sin sesión: el panel de administración no entrega datos",
+        "esperado": "RECHAZA",
+        "ms": 799,
+        "observado": "RECHAZA",
+        "ok": true,
+        "detalle": "estados 401/401/401",
+        "motivo": ""
+      },
+      {
+        "id": "E-RESERVA-CANCELA",
+        "nivel": "E2E",
+        "nombre": "Reserva de punta a punta: reservar → idempotencia → consultar → cupo baja → cancelar → cupo se restituye",
+        "esperado": "ACEPTA",
+        "ms": 4103,
+        "omitido": "no hay turno con al menos 2 cupos"
+      },
+      {
+        "id": "E-RESERVA-EXCESO",
+        "nivel": "E2E",
+        "nombre": "Reservar más personas que los cupos disponibles se rechaza y no crea reserva",
+        "esperado": "RECHAZA",
+        "ms": 4120,
+        "omitido": "no hay turnos con cupo"
+      },
+      {
+        "id": "E-UI-HOME",
+        "nivel": "E2E",
+        "nombre": "[navegador] La página principal muestra tarjetas del catálogo",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "omitido": "Playwright no está instalado (opcional): cd pruebas && npm init -y && npm i playwright && npx playwright install chromium"
+      },
+      {
+        "id": "E-UI-DETALLE",
+        "nivel": "E2E",
+        "nombre": "[navegador] Al abrir una tarjeta se muestra el detalle con su título",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "omitido": "Playwright no está instalado (opcional): cd pruebas && npm init -y && npm i playwright && npx playwright install chromium"
+      },
+      {
+        "id": "E-UI-MOVIL",
+        "nivel": "E2E",
+        "nombre": "[navegador] En un móvil (390 px) la página principal no se desborda horizontalmente",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "omitido": "Playwright no está instalado (opcional): cd pruebas && npm init -y && npm i playwright && npx playwright install chromium"
+      },
+      {
+        "id": "E-UI-BUSCA-VACIO",
+        "nivel": "E2E",
+        "nombre": "[navegador] Buscar un texto sin coincidencias no muestra tarjetas",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "omitido": "Playwright no está instalado (opcional): cd pruebas && npm init -y && npm i playwright && npx playwright install chromium"
+      },
+      {
+        "id": "E-UI-LOGIN-MALO",
+        "nivel": "E2E",
+        "nombre": "[navegador] Un login con credenciales falsas no inicia sesión y muestra error",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "omitido": "Playwright no está instalado (opcional): cd pruebas && npm init -y && npm i playwright && npx playwright install chromium"
+      },
+      {
+        "id": "E-UI-ADMIN-REDIR",
+        "nivel": "E2E",
+        "nombre": "[navegador] Entrar a /admin sin sesión redirige al login de administración",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "omitido": "Playwright no está instalado (opcional): cd pruebas && npm init -y && npm i playwright && npx playwright install chromium"
+      },
+      {
+        "id": "E-UI-RUTA-NO",
+        "nivel": "E2E",
+        "nombre": "[navegador] Una ruta inexistente muestra \"Página no encontrada\"",
+        "esperado": "RECHAZA",
+        "ms": 0,
+        "omitido": "Playwright no está instalado (opcional): cd pruebas && npm init -y && npm i playwright && npx playwright install chromium"
+      },
+      {
+        "id": "E-UI-ADMIN-PANEL",
+        "nivel": "E2E",
+        "nombre": "[navegador] Administrador: inicia sesión y ve el menú de administración sin \"Mis reservas\"",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "omitido": "Playwright no está instalado (opcional): cd pruebas && npm init -y && npm i playwright && npx playwright install chromium"
+      },
+      {
+        "id": "E-UI-ADMIN-RESERVAS",
+        "nivel": "E2E",
+        "nombre": "[navegador] Administrador: Reservas y check-in carga y se actualiza solo",
+        "esperado": "ACEPTA",
+        "ms": 0,
+        "omitido": "Playwright no está instalado (opcional): cd pruebas && npm init -y && npm i playwright && npx playwright install chromium"
+      }
+    ]
+  ]
+}

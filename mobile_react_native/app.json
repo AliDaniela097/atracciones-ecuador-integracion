@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Atracciones Ecuador",
+    "slug": "atracciones-ecuador-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "ec.atracciones.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-secure-store"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "487d96bc-83d4-456a-bd44-7b9f57ffcd82"
+      }
+    },
+    "owner": "adbasantess-team"
+  }
+}

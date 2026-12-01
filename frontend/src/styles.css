@@ -498,3 +498,15 @@ td.acc a{color:var(--acento)}td.acc a:hover{color:var(--noche)}
 .tabla-clientes th{white-space:nowrap}
 .tabla-clientes td.nom{min-width:170px}
 .tabla-clientes td small{margin-left:4px}
+
+/* Webhooks */
+.ins-pendiente{color:#8a5300;background:#fff1d6}
+.ins-entregada{color:#0b6b43;background:#dff7ea}
+.ins-muerta{background:#3b0d0d;color:#fff}
+.barra-titulo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.tabla-hooks th,.tabla-hooks td{padding:11px 10px;font-size:.88rem}
+.tabla-hooks th{white-space:nowrap}
+.tabla-hooks td.url{max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tabla-hooks td.acc button{padding:6px 12px;font-size:.8rem}
+.alerta .clave{display:inline-block;margin-top:8px;word-break:break-all;user-select:all}
+.tabla-hooks + h2,.scroll + h2,.vacio + h2{margin-top:34px}
